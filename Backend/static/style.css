@@ -1,0 +1,270 @@
+:root {
+    --green-dark: #3f6f55;
+    --green-main: #4f7f5f;
+    --green-light: #e7f2ec;
+    --bg-cream: #f7f7f2;
+    --text-dark: #2c3e34;
+    --shadow-soft: 0 10px 30px rgba(0,0,0,0.08);
+    --shadow-card: 0 8px 22px rgba(0,0,0,0.07);
+}
+
+/* ================= GLOBAL ================= */
+body {
+    background-color: var(--bg-cream);
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+.page {
+    padding-bottom: 60px;
+}
+
+/* ================= NAVBAR ================= */
+.main-nav {
+    background: linear-gradient(90deg, var(--green-dark), var(--green-main));
+    padding: 12px 0;
+}
+
+.main-nav .navbar-brand,
+.main-nav .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+
+.main-nav .nav-link {
+    margin-left: 10px;
+}
+
+.main-nav .nav-link:hover {
+    text-decoration: underline;
+    opacity: 0.9;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    color: #fff;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    margin-bottom: 30px;
+    opacity: 0.95;
+}
+
+.hero .btn {
+    padding: 12px 28px;
+    border-radius: 12px;
+    margin: 6px;
+    font-weight: 500;
+}
+
+/* ================= CENTER CARD (LOGIN / REGISTER) ================= */
+.center-card {
+    background: #fff;
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+}
+
+.center-card h3 {
+    text-align: center;
+    margin-bottom: 22px;
+    color: var(--green-dark);
+    font-weight: 600;
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.dash-header {
+    background: linear-gradient(135deg, #eaf4ee, #f7fbf9);
+    border-radius: 16px;
+    padding: 26px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-soft);
+}
+
+.dash-header h3 {
+    margin: 0;
+    color: var(--green-dark);
+    font-weight: 600;
+}
+
+/* ================= MODAL (BOOK APPOINTMENT) ================= */
+.modal-content {
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+}
+
+.modal-header {
+    border-bottom: none;
+    padding: 20px 24px;
+}
+
+.modal-title {
+    color: var(--green-dark);
+    font-weight: 600;
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+.modal-footer {
+    border-top: none;
+    padding: 18px 24px;
+}
+
+/* ================= FORM ELEMENTS ================= */
+input,
+select,
+textarea {
+    border-radius: 10px !important;
+    padding: 10px 12px !important;
+}
+
+textarea {
+    resize: none;
+}
+
+/* ================= AI SUGGESTION BOX ================= */
+#ai-box .alert {
+    border-radius: 12px;
+    background-color: var(--green-light);
+    border: none;
+    color: var(--text-dark);
+}
+
+/* ================= APPOINTMENT LIST ================= */
+#appointments-list .card {
+    border-radius: 14px;
+    box-shadow: var(--shadow-card);
+    padding: 14px;
+}
+
+/* ================= TABLE ================= */
+table {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+}
+
+.table thead {
+    background-color: var(--green-light);
+}
+
+/* ================= BUTTONS ================= */
+.btn-success {
+    background-color: var(--green-main);
+    border: none;
+    font-weight: 500;
+}
+
+.btn-success:hover {
+    background-color: var(--green-dark);
+}
+
+.btn-outline-primary {
+    border-color: var(--green-main);
+    color: var(--green-main);
+    font-weight: 500;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--green-main);
+    color: #fff;
+}
+
+/* ================= SMALL SCREENS ================= */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .dashboard {
+        margin-top: 20px;
+    }
+}
+/* ================= HEALTH TIP CARD ================= */
+.health-tip-card {
+    background: linear-gradient(135deg, #f1faf4, #ffffff);
+    border-left: 6px solid var(--green-main);
+    padding: 18px 22px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.health-tip-card h6 {
+    color: var(--green-dark);
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.health-tip-card p {
+    margin: 0;
+    color: #555;
+    font-size: 0.95rem;
+}
+/* ================= HOME FEATURE CARDS ================= */
+.feature-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+}
+
+.feature-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+.feature-card h5 {
+    color: var(--green-dark);
+    font-weight: 600;
+}
+
+.feature-card p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.stat-card {
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    background: white;
+}
+
+.stat-card h6 {
+    color: #5f8f6b;
+    margin-bottom: 10px;
+}
+
+.stat-card h2 {
+    color: #4a7c59;
+    font-weight: 700;
+}
